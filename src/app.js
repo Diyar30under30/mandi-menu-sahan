@@ -455,8 +455,8 @@
   (function () {
     var el = $('open-state'); if (!el) return;
     var d = new Date(), h = (d.getUTCHours() + 5) % 24;
-    var open = h >= 11 || h < 1;
-    el.textContent = open ? 'Открыто до 01:00' : 'Закрыто · откроемся в 11:00';
+    var open = h >= 10; // 10:00–24:00
+    el.textContent = open ? 'Открыто до 24:00' : 'Закрыто · откроемся в 10:00';
     el.classList.toggle('closed', !open);
   })();
 

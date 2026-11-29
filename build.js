@@ -286,7 +286,7 @@ function mandiSection(sec, cat) {
   <div class="hero">
     <div class="hero__lamp" aria-hidden="true"></div>
     <div class="hero__text">
-      <p class="over"><span class="status" id="open-state">Ежедневно 11:00–01:00</span><span class="over__sep" aria-hidden="true">·</span>${esc(meta.halalNote)}</p>
+      <p class="over"><span class="status" id="open-state">${esc(meta.hours.replace(", ", " "))}</span><span class="over__sep" aria-hidden="true">·</span>${esc(meta.halalNote)}</p>
       <h3 class="display" id="h-${cat.id}">${esc(cat.label)}</h3>
       <p class="lead">${esc(cat.lead)}</p>
     </div>

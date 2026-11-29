@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mandi Center — меню · Астана</title>
-<meta name="description" content="Меню Mandi Center: манди на 1, 2 и 5 персон, карак, лимонады и десерты. Арабская (йеменская) кухня, халяльная кухня. Астана, ул. Максута Нарикбаева, 5, ежедневно, 11:00–01:00.">
+<meta name="description" content="Меню Mandi Center: манди на 1, 2 и 5 персон, карак, лимонады и десерты. Арабская (йеменская) кухня, халяльная кухня. Астана, ул. Максута Нарикбаева, 5, ежедневно, 10:00–24:00.">
 <meta name="theme-color" content="#10142B">
 <meta property="og:title" content="Mandi Center — меню">
 <meta property="og:description" content="Манди на 1, 2 и 5 персон, карак, лимонады и десерты. Астана, ул. Максута Нарикбаева, 5.">
@@ -762,7 +762,7 @@ dialog::backdrop { background: rgba(6, 8, 20, .68); -webkit-backdrop-filter: blu
   <div class="hero">
     <div class="hero__lamp" aria-hidden="true"></div>
     <div class="hero__text">
-      <p class="over"><span class="status" id="open-state">Ежедневно 11:00–01:00</span><span class="over__sep" aria-hidden="true">·</span>Халяльная кухня</p>
+      <p class="over"><span class="status" id="open-state">Ежедневно 10:00–24:00</span><span class="over__sep" aria-hidden="true">·</span>Халяльная кухня</p>
       <h3 class="display" id="h-mandi">Манди</h3>
       <p class="lead">Блюдо из Йемена: ароматный рис со специями и мясо, томлённое до мягкости</p>
     </div>
@@ -1924,7 +1924,7 @@ dialog::backdrop { background: rgba(6, 8, 20, .68); -webkit-backdrop-filter: blu
       <dl class="facts">
         <div><dt>Кухня</dt><dd>Арабская (йеменская) кухня<br>Халяльная кухня</dd></div>
         <div><dt>Адрес</dt><dd>Астана, ул. Максута Нарикбаева, 5</dd></div>
-        <div><dt>Часы</dt><dd>Ежедневно, 11:00–01:00</dd></div>
+        <div><dt>Часы</dt><dd>Ежедневно, 10:00–24:00</dd></div>
       </dl>
       <div class="links">
         <a class="link" href="tel:+77782453572"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4.2-2 1.3a11 11 0 0 0 5.9 5.9l1.3-2 4.2 1.5v3a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1z"/></svg><span>Позвонить</span></a>
@@ -2458,8 +2458,8 @@ dialog::backdrop { background: rgba(6, 8, 20, .68); -webkit-backdrop-filter: blu
   (function () {
     var el = $('open-state'); if (!el) return;
     var d = new Date(), h = (d.getUTCHours() + 5) % 24;
-    var open = h >= 11 || h < 1;
-    el.textContent = open ? 'Открыто до 01:00' : 'Закрыто · откроемся в 11:00';
+    var open = h >= 10; // 10:00–24:00
+    el.textContent = open ? 'Открыто до 24:00' : 'Закрыто · откроемся в 10:00';
     el.classList.toggle('closed', !open);
   })();
 
